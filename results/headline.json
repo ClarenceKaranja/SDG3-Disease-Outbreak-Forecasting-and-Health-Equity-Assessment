@@ -1,0 +1,22 @@
+{
+  "last": 2024,
+  "spend_year": 2023,
+  "countries": 191,
+  "r2": 0.77,
+  "ratio_lka": 0.27,
+  "ratio_usa": 2.76,
+  "ratio_ken": 1.13,
+  "world_1990": 93.5,
+  "world_last": 37.4,
+  "kenya_2000": 95.2,
+  "kenya_last": 38.8,
+  "kenya_2030": 34.0,
+  "kenya_2030_low": 32.4,
+  "kenya_2030_high": 42.8,
+  "above_now": 66,
+  "above_2030": 61,
+  "above_2030_sure": 58,
+  "malaria_2015": 59.0,
+  "malaria_last": 64.0,
+  "range_held": 82
+}

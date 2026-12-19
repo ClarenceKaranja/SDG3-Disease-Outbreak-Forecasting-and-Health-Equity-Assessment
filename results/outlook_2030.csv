@@ -1,0 +1,67 @@
+code,country,now,middle,low,high
+AFG,Afghanistan,53.0,43.2,41.1,54.3
+AGO,Angola,49.0,41.6,39.5,52.2
+BDI,Burundi,47.1,36.9,35.2,46.5
+BEN,Benin,74.7,63.3,60.3,79.6
+BFA,Burkina Faso,74.9,61.4,58.4,77.2
+BGD,Bangladesh,30.5,25.7,24.5,32.4
+BWA,Botswana,33.3,26.4,25.1,33.2
+CAF,Central African Republic,89.7,57.8,55.0,72.6
+CIV,Côte d'Ivoire,64.5,53.3,50.7,67.0
+CMR,Cameroon,64.8,52.4,49.9,65.9
+COD,"Congo, Dem. Rep.",89.7,87.9,83.7,110.6
+COG,"Congo, Rep.",39.1,32.0,30.5,40.3
+COM,Comoros,39.0,33.6,32.0,42.3
+DJI,Djibouti,48.9,40.4,38.5,50.8
+DMA,Dominica,35.7,41.0,39.1,51.6
+DOM,Dominican Republic,30.6,28.3,26.9,35.6
+ERI,Eritrea,34.3,28.0,26.7,35.2
+ETH,Ethiopia,44.5,34.6,32.9,43.5
+FJI,Fiji,29.1,35.8,34.1,45.0
+GAB,Gabon,32.6,26.6,25.3,33.4
+GHA,Ghana,35.9,27.8,26.5,35.0
+GIN,Guinea,92.1,80.4,76.6,101.2
+GMB,"Gambia, The",42.4,34.0,32.3,42.7
+GNB,Guinea-Bissau,67.3,54.7,52.0,68.7
+GNQ,Equatorial Guinea,68.0,55.5,52.9,69.8
+GUY,Guyana,25.2,20.9,19.9,26.3
+HTI,Haiti,52.8,44.2,42.1,55.6
+IND,India,26.6,19.1,18.1,24.0
+KEN,Kenya,38.8,34.0,32.4,42.8
+KIR,Kiribati,53.1,50.4,47.9,63.3
+LAO,Lao PDR,29.4,22.2,21.2,28.0
+LBR,Liberia,86.4,80.6,76.7,101.4
+LSO,Lesotho,60.0,51.4,48.9,64.7
+MDG,Madagascar,62.4,60.5,57.6,76.1
+MHL,Marshall Islands,26.7,22.3,21.2,28.0
+MLI,Mali,73.0,55.8,53.1,70.1
+MMR,Myanmar,36.9,29.9,28.5,37.6
+MOZ,Mozambique,59.4,49.8,47.4,62.6
+MRT,Mauritania,36.9,30.5,29.1,38.4
+MWI,Malawi,48.8,43.1,41.0,54.2
+NAM,Namibia,39.5,34.3,32.6,43.1
+NER,Niger,110.7,102.0,97.1,128.3
+NGA,Nigeria,115.6,113.8,108.3,143.1
+NPL,Nepal,25.1,19.1,18.1,24.0
+PAK,Pakistan,56.0,46.2,44.0,58.1
+PHL,Philippines,26.5,25.6,24.4,32.2
+PNG,Papua New Guinea,39.4,32.9,31.3,41.3
+PSE,West Bank and Gaza,37.9,52.7,50.1,66.2
+RWA,Rwanda,37.7,32.1,30.6,40.4
+SDN,Sudan,61.6,59.4,56.6,74.7
+SEN,Senegal,36.5,29.0,27.6,36.4
+SLE,Sierra Leone,90.5,70.9,67.5,89.2
+SOM,"Somalia, Fed. Rep.",101.1,83.7,79.6,105.2
+SSD,South Sudan,96.7,66.0,62.9,83.0
+SWZ,Eswatini,45.1,38.0,36.2,47.8
+TCD,Chad,97.3,80.9,77.0,101.8
+TGO,Togo,56.1,46.1,43.9,58.0
+TJK,Tajikistan,28.1,25.5,24.3,32.1
+TKM,Turkmenistan,39.0,36.8,35.1,46.3
+TLS,Timor-Leste,47.6,40.7,38.7,51.1
+TZA,Tanzania,37.0,28.8,27.4,36.2
+UGA,Uganda,48.7,42.9,40.8,53.9
+YEM,"Yemen, Rep.",38.1,32.9,31.3,41.3
+ZAF,South Africa,35.1,32.6,31.0,41.0
+ZMB,Zambia,48.4,41.5,39.5,52.2
+ZWE,Zimbabwe,64.7,67.8,64.6,85.3

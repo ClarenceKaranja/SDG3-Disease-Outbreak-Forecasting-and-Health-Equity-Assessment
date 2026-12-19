@@ -1,0 +1,17 @@
+/* SDG 3 only. */
+.guess{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:1.25rem 2.5rem;align-items:center}
+.guess .ask{margin:.6rem 0 .4rem;color:var(--ink-soft)}
+.guess output{font-weight:600;min-width:7.5rem}
+.guess .answer{min-height:3.6rem;margin-top:.75rem;color:var(--ink-soft)}
+.guess .answer b{color:var(--ink)}
+.births svg{display:block;width:100%;height:auto;fill:#3d3357}
+.births .on{fill:var(--accent)}
+.births .truth{fill:var(--c4)}
+.options{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1rem}
+.options span{color:var(--muted);font-size:.95rem;margin-right:.25rem}
+.options button{min-height:2.5rem;font-size:.95rem}
+.country .top{display:flex;flex-wrap:wrap;gap:.9rem 2rem;margin-bottom:1.1rem}
+.country select{min-width:12rem}
+.country h3{font-size:1.35rem;margin-bottom:.3rem}
+.says{color:var(--ink-soft);margin:.25rem 0 1rem;min-height:3.4rem;max-width:90ch}
+@media (max-width:820px){.guess{grid-template-columns:minmax(0,1fr)}.says{min-height:8.5rem}.guess .answer{min-height:5.2rem}}

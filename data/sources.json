@@ -1,0 +1,38 @@
+[
+  {
+    "code": "SH.DYN.MORT",
+    "file": "data/raw/SH.DYN.MORT.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/SH.DYN.MORT?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "9476788f13a4582300ec786049d5b6cf7276db76d3393eb2793269d8d674d3ed",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "code": "SH.XPD.CHEX.PP.CD",
+    "file": "data/raw/SH.XPD.CHEX.PP.CD.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/SH.XPD.CHEX.PP.CD?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "b7e26865129ece859ae8d7f636ec674c5e9e281d36813d7a36d60e705f7c25df",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "code": "SH.MLR.INCD.P3",
+    "file": "data/raw/SH.MLR.INCD.P3.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/SH.MLR.INCD.P3?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "404d73f16bad60079991a7de374f8c108540e0273eba5ebba663ce8f4031e7f8",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "code": "SH.TBS.INCD",
+    "file": "data/raw/SH.TBS.INCD.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/SH.TBS.INCD?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "2412b19cdf158544ca059bc69a7af27d7840bd611f4656ccfa1bd7c802b9dbc1",
+    "licence": "CC BY 4.0"
+  }
+]
